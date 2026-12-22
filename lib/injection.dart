@@ -31,43 +31,7 @@ class AppServices {
           Provider<ApiClient>.value(value: api),
           Provider<ProductRemoteDataSource>(
               create: (_) => ProductRemoteDataSource(api)),
-          Provider<ProductRepository>(
-            create: (context) =>
-                ProductRepositoryImpl(context.read<ProductRemoteDataSource>()),
-          ),
-          Provider(create: (context) => GetProducts(context.read())),
-          Provider(create: (context) => SearchProducts(context.read())),
-          Provider(create: (context) => GetCategories(context.read())),
-          Provider(create: (context) => GetProductsByCategory(context.read())),
-          Provider(create: (context) => GetProductDetail(context.read())),
-          ChangeNotifierProvider(
-            create: (context) => ProductListProvider(
-              getProducts: context.read(),
-              searchProducts: context.read(),
-              getCategories: context.read(),
-              getProductsByCategory: context.read(),
-            )..loadInitial(),
-          ),
-          Provider<CartLocalDataSource>(
-              create: (_) => CartLocalDataSource(prefs)),
-          Provider<CartRepository>(
-            create: (context) =>
-                CartRepositoryImpl(context.read<CartLocalDataSource>()),
-          ),
-          Provider(create: (context) => GetCart(context.read())),
-          Provider(create: (context) => SaveCart(context.read())),
-          Provider(create: (context) => ClearCart(context.read())),
-          ChangeNotifierProvider(
-            create: (context) => CartProvider(
-              getCart: context.read(),
-              saveCart: context.read(),
-              clearCart: context.read(),
-            )..load(),
-          ),
-          ChangeNotifierProvider(create: (_) => ThemeProvider(prefs)..load()),
-        ],
-        child: child,
-      );
+         
 
   static Future<AppServices> create() async {
     final prefs = await SharedPreferences.getInstance();
