@@ -38,12 +38,6 @@ class _ProductListScreenState extends State<ProductListScreen> {
     });
   }
 
-  @override
-  void dispose() {
-    _scroll.dispose();
-    super.dispose();
-  }
-
   void _openDetails(BuildContext context, int index) {
     final product = context.read<ProductListProvider>().products[index];
     Navigator.push(
