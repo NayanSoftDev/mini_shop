@@ -10,9 +10,5 @@ class ThemeProvider extends ChangeNotifier {
     notifyListeners();
   }
 
-  Future<void> toggle() async {
-    dark = !dark;
-    await _prefs.setBool('dark_theme', dark);
-    notifyListeners();
   }
 }
