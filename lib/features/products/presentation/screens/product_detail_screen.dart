@@ -12,9 +12,6 @@ import '../providers/product_detail_provider.dart';
 class ProductDetailScreen extends StatefulWidget {
   const ProductDetailScreen({super.key, required this.product});
 
-  /// The product already loaded by the list. It is shown immediately (this is
-  /// what lets the Hero animation run) while fresh details load in the
-  /// background.
   final Product product;
 
   @override
@@ -31,13 +28,7 @@ class _ProductDetailScreenState extends State<ProductDetailScreen> {
     super.dispose();
   }
 
-  Widget _image(String url) => CachedNetworkImage(
-        imageUrl: url,
-        fit: BoxFit.contain,
-        placeholder: (_, __) => const ShimmerBox(),
-        errorWidget: (_, __, ___) => const Icon(Icons.broken_image),
-      );
-
+ 
   @override
   Widget build(BuildContext context) {
     final detail = context.watch<ProductDetailProvider>();
