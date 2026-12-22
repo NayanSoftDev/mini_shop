@@ -27,18 +27,7 @@ class CartProvider extends ChangeNotifier {
   double get deliveryFee => AppConstants.deliveryFee;
   double get total => ((subtotal + deliveryFee) * 100).round() / 100;
 
-  Future<void> load() async {
-    items
-      ..clear()
-      ..addAll(await _getCart());
-    notifyListeners();
-  }
 
-  /// Updates the UI first, then persists the new cart.
-  Future<void> _commit() async {
-    notifyListeners();
-    await _saveCart(items);
-  }
 
   Future<void> add(Product p) async {
     if (p.stock <= 0) return;
