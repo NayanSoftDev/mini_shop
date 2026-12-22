@@ -75,6 +75,16 @@ class ProductListProvider extends ChangeNotifier {
     notifyListeners();
   }
 
+  Future<void> loadMore() async {
+    if (loading || loadingMore || !_hasMore || error != null || paginationError != null) return;
+    await _loadMore();
+  }
+
+  /// Retries a failed page only when the user explicitly taps Retry.
+  Future<void> retryLoadMore() async {
+    if (paginationError == null) return;
+    await _loadMore();
+  }
 
   Future<void> _loadMore() async {
     if (loading || loadingMore || !_hasMore || error != null) return;
