@@ -28,7 +28,13 @@ class _ProductDetailScreenState extends State<ProductDetailScreen> {
     super.dispose();
   }
 
- 
+  Widget _image(String url) => CachedNetworkImage(
+        imageUrl: url,
+        fit: BoxFit.contain,
+        placeholder: (_, __) => const ShimmerBox(),
+        errorWidget: (_, __, ___) => const Icon(Icons.broken_image),
+      );
+
   @override
   Widget build(BuildContext context) {
     final detail = context.watch<ProductDetailProvider>();
