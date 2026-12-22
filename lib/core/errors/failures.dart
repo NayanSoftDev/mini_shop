@@ -6,7 +6,6 @@ class AppFailure implements Exception {
   String toString() => message;
 }
 
-/// Turns any thrown object into a user-facing message.
 String failureMessage(Object error) => error is AppFailure
     ? error.message
     : 'Something went wrong. Please try again.';
