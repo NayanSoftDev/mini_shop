@@ -14,7 +14,7 @@ class CategoryChips extends StatelessWidget {
   final ValueChanged<String?> onSelected;
   @override
   Widget build(BuildContext context) => SizedBox(
-       
+        height: 48,
         child: ListView(
           scrollDirection: Axis.horizontal,
           children: [
