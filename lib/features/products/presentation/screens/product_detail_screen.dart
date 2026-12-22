@@ -12,9 +12,6 @@ import '../providers/product_detail_provider.dart';
 class ProductDetailScreen extends StatefulWidget {
   const ProductDetailScreen({super.key, required this.product});
 
-  /// The product already loaded by the list. It is shown immediately (this is
-  /// what lets the Hero animation run) while fresh details load in the
-  /// background.
   final Product product;
 
   @override

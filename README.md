@@ -4,9 +4,10 @@ Mini Shop is a small Flutter app for browsing products and managing a shopping c
 
 ## Screenshots
 
-<!-- Add screenshots to the screenshots/ folder and keep these lines in sync. -->
-<img src="screenshots/home.png" width="220"> <img src="screenshots/details.png" width="220"> <img src="screenshots/cart.png" width="220">
-<img src="screenshots/checkout.png" width="220"> <img src="screenshots/dark.png" width="220">
+The app screenshots are saved in the `screenshots/` folder.
+
+<img src="screenshots/Screenshot_1797926172.png" width="180"> <img src="screenshots/Screenshot_1797926179.png" width="180"> <img src="screenshots/Screenshot_1797926208.png" width="180"> <img src="screenshots/Screenshot_1797926219.png" width="180"> <img src="screenshots/Screenshot_1797926222.png" width="180">
+<img src="screenshots/Screenshot_1797926232.png" width="180"> <img src="screenshots/Screenshot_1797926239.png" width="180"> <img src="screenshots/Screenshot_1797926244.png" width="180"> <img src="screenshots/Screenshot_1797926262.png" width="180"> <img src="screenshots/Screenshot_1797926265.png" width="180">
 
 ## Requirements
 
