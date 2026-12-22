@@ -15,8 +15,7 @@ class ProductDetailProvider extends ChangeNotifier {
 
   Future<void> load(int id) async {
     loading = true;
-    error = null;
-    noInternet = false;
+   
     notifyListeners();
     try {
       product = await _getProductDetail(id);
