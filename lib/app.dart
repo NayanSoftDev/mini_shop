@@ -6,16 +6,5 @@ import 'features/theme/presentation/providers/theme_provider.dart';
 import 'features/products/presentation/screens/product_list_screen.dart';
 
 class MiniShopApp extends StatelessWidget {
-  const MiniShopApp({super.key});
-  @override
-  Widget build(BuildContext context) => Consumer<ThemeProvider>(
-        builder: (_, theme, __) => MaterialApp(
-          title: 'Mini Shop',
-          debugShowCheckedModeBanner: false,
-          theme: AppTheme.light,
-          darkTheme: AppTheme.dark,
-          themeMode: theme.dark ? ThemeMode.dark : ThemeMode.light,
-          home: const ProductListScreen(),
-        ),
-      );
+  
 }
