@@ -1,9 +1,7 @@
 import 'dart:async' show TimeoutException;
 import 'dart:convert';
 import 'dart:io';
-
 import 'package:http/http.dart' as http;
-
 import '../constants/app_constants.dart';
 import '../errors/failures.dart';
 
