@@ -6,10 +6,10 @@ class EmptyView extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Center(
         child: Column(
-          mainAxisSize: MainAxisSize.min,
+          
           children: [
             const Icon(Icons.inventory_2_outlined, size: 56),
-            const SizedBox(height: 12),
+            
             Text(message, style: Theme.of(context).textTheme.titleMedium),
           ],
         ),
